@@ -3,7 +3,8 @@ import { SiteLinks } from "@/data/SiteLinks";
 
 export const SITE_LINKS = [
   SiteLinks.homeTop,
-  SiteLinks.projectsTop,
+  // The Projects tab appears once there are projects to show.
+  ...(ProjectLinks.length > 0 ? [SiteLinks.projectsTop] : []),
   SiteLinks.assignmentsTop,
   [
     SiteLinks.milestone_1_top,
