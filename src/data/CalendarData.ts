@@ -333,11 +333,11 @@ export const calendarData: CourseCalendarData = {
     },
     assignment_1_3: {
       type: "assignment",
-      title: "Assignment 1.3: Final Proposal",
+      title: "Assignment 1.3: Revised Proposals",
       link: SiteLinks.assignment_1_3_top.href,
       date: verifyCalendarDate("2027-01-14", "Thu"),
       submission: "canvas",
-      submitCanvasTime: "3:00pm",
+      submitCanvasTime: "8:00pm",
       submitCanvasLink:
         "https://canvas.uw.edu/courses/1943801/assignments/12043406",
     },
