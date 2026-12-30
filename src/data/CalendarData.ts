@@ -341,14 +341,16 @@ export const calendarData: CourseCalendarData = {
       submitCanvasLink:
         "https://canvas.uw.edu/courses/1943801/assignments/12043406",
     },
-    // assignment_1_4: {
-    // type: "assignment",
-    // title: "Assignment 1.4: Design Ideation",
-    // link: SiteLinks.assignment_1_4_top.href,
-    // date: verifyCalendarDate("2027-01-15", "Fri"),
-    // submission: "canvas",
-    // submitCanvasTime: "8:00pm",
-    // },
+    assignment_1_4: {
+      type: "assignment",
+      title: "Assignment 1.4: Design Ideation",
+      link: SiteLinks.assignment_1_4_top.href,
+      date: verifyCalendarDate("2027-01-15", "Fri"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043407",
+    },
     // milestone_1_report: {
     // type: "assignment",
     // title: "Milestone 1: Report",
