@@ -322,14 +322,16 @@ export const calendarData: CourseCalendarData = {
       submitCanvasLink:
         "https://canvas.uw.edu/courses/1943801/assignments/12043404",
     },
-    // assignment_1_2: {
-    // type: "assignment",
-    // title: "Assignment 1.2: Group Proposals",
-    // link: SiteLinks.assignment_1_2_top.href,
-    // date: verifyCalendarDate("2027-01-11", "Mon"),
-    // submission: "canvas",
-    // submitCanvasTime: "3:00pm",
-    // },
+    assignment_1_2: {
+      type: "assignment",
+      title: "Assignment 1.2: Group Proposals",
+      link: SiteLinks.assignment_1_2_top.href,
+      date: verifyCalendarDate("2027-01-11", "Mon"),
+      submission: "canvas",
+      submitCanvasTime: "3:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043405",
+    },
     // assignment_1_3: {
     // type: "assignment",
     // title: "Assignment 1.3: Final Proposal",
