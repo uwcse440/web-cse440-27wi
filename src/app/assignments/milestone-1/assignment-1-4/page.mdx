@@ -10,6 +10,7 @@ import { default as GroupAssignment } from "@/contentcomponents/GroupAssignment.
 import { default as PriorSamplesWarning } from "@/contentcomponents/PriorSamplesWarning.mdx";
 import { CourseDataLink } from "@/components/links/CourseDataLink";
 import { SiteLink } from "@/components/links/SiteLink";
+import { PriorSamples } from "@/components/PriorSamples";
 import { SiteLinks } from "@/data/SiteLinks";
 import { Paths } from "@/paths";
 import { calendarData } from "@/data/CalendarData";
@@ -110,8 +111,12 @@ This assignment will be graded on completion of the following components:
 
 2. __Clarity and Presentation__
 
+<PriorSamples>
+
 ## Prior Samples
 
 <PriorSamplesWarning />
 
 <ProjectMilestoneSamples assignment='m1_a14' />
+
+</PriorSamples>
