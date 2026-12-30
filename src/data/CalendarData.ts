@@ -86,8 +86,7 @@ export const calendarData: CourseCalendarData = {
       type: "lecture",
       date: verifyCalendarDate("2027-01-12", "Tue"),
       timeAndLocation: TIME_AND_LOCATION_LECTURE,
-      // title: "Introduction to Critique",
-      title: "Lecture: TBD",
+      title: "Lecture: Introduction to Critique",
     },
     {
       type: "lecture",
@@ -332,14 +331,16 @@ export const calendarData: CourseCalendarData = {
       submitCanvasLink:
         "https://canvas.uw.edu/courses/1943801/assignments/12043405",
     },
-    // assignment_1_3: {
-    // type: "assignment",
-    // title: "Assignment 1.3: Final Proposal",
-    // link: SiteLinks.assignment_1_3_top.href,
-    // date: verifyCalendarDate("2027-01-14", "Thu"),
-    // submission: "canvas",
-    // submitCanvasTime: "3:00pm",
-    // },
+    assignment_1_3: {
+      type: "assignment",
+      title: "Assignment 1.3: Final Proposal",
+      link: SiteLinks.assignment_1_3_top.href,
+      date: verifyCalendarDate("2027-01-14", "Thu"),
+      submission: "canvas",
+      submitCanvasTime: "3:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043406",
+    },
     // assignment_1_4: {
     // type: "assignment",
     // title: "Assignment 1.4: Design Ideation",
