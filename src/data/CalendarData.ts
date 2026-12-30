@@ -312,14 +312,16 @@ export const calendarData: CourseCalendarData = {
     // //
     // // Milestone 1
     // //
-    // assignment_1_1: {
-    // type: "assignment",
-    // title: "Assignment 1.1: Individual Brainstorm",
-    // link: SiteLinks.assignment_1_1_top.href,
-    // date: verifyCalendarDate("2027-01-05", "Tue"),
-    // submission: "canvas",
-    // submitCanvasTime: "10:00pm",
-    // },
+    assignment_1_1: {
+      type: "assignment",
+      title: "Assignment 1.1: Individual Brainstorm",
+      link: SiteLinks.assignment_1_1_top.href,
+      date: verifyCalendarDate("2027-01-06", "Wed"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043404",
+    },
     // assignment_1_2: {
     // type: "assignment",
     // title: "Assignment 1.2: Group Proposals",
