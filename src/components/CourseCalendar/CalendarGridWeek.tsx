@@ -2,11 +2,11 @@
 
 import * as React from "react";
 
-import { calendarData } from "@/data/CalendarData";
 import { CalendarGridDay } from "@/components/CourseCalendar/CalendarGridDay";
+import { calendarData } from "@/data/CalendarData";
+import { CalendarWeek } from "@/types/CalendarData";
 import { calendarItemsForDate } from "@/utils/calendarData";
 import { parseCalendarDate } from "@/utils/calendarDate";
-import { CalendarWeek } from "@/types/CalendarData";
 import { idAnchorText } from "@/utils/idAnchorText";
 import { ExpandCircleDownOutlined } from "@mui/icons-material";
 import { Box, Collapse, Grid, Paper, Typography } from "@mui/material";
@@ -88,8 +88,10 @@ export const CalendarGridWeek: React.FunctionComponent<{
         <Collapse in={expanded} mountOnEnter unmountOnExit>
           <Grid container>
             {calendarWeek.dates.map((calendarDateCurrent) => {
-              const calendarItemsCurrent =
-                calendarItemsForDate(calendarData, calendarDateCurrent);
+              const calendarItemsCurrent = calendarItemsForDate(
+                calendarData,
+                calendarDateCurrent,
+              );
 
               return (
                 <React.Fragment key={calendarDateCurrent}>

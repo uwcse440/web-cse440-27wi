@@ -14,10 +14,10 @@ import {
 import { parseCalendarDate } from "@/utils/calendarDate";
 import {
   clamp as clampDate,
+  format as datefnsFormat,
   eachDayOfInterval,
   eachWeekOfInterval,
   endOfWeek,
-  format as datefnsFormat,
 } from "date-fns";
 
 // --- Calendar Item Filters ---
@@ -80,7 +80,9 @@ export function filterStudioCalendarItems(
 
 // --- Calendar Data Queries ---
 
-export function calendarDates(calendarData: CourseCalendarData): CalendarDate[] {
+export function calendarDates(
+  calendarData: CourseCalendarData,
+): CalendarDate[] {
   return eachDayOfInterval({
     start: parseCalendarDate(calendarData.datesOfInstruction.start),
     end: parseCalendarDate(calendarData.datesOfInstruction.end),
@@ -89,7 +91,9 @@ export function calendarDates(calendarData: CourseCalendarData): CalendarDate[] 
   });
 }
 
-export function calendarWeeks(calendarData: CourseCalendarData): CalendarWeek[] {
+export function calendarWeeks(
+  calendarData: CourseCalendarData,
+): CalendarWeek[] {
   return eachWeekOfInterval({
     start: parseCalendarDate(calendarData.datesOfInstruction.start),
     end: parseCalendarDate(calendarData.datesOfInstruction.end),
@@ -112,7 +116,9 @@ export function calendarWeeks(calendarData: CourseCalendarData): CalendarWeek[] 
   });
 }
 
-export function calendarItems(calendarData: CourseCalendarData): CalendarItem[] {
+export function calendarItems(
+  calendarData: CourseCalendarData,
+): CalendarItem[] {
   return [
     ...Object.values(calendarData.assignments),
     ...calendarData.aways,
