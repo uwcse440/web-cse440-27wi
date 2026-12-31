@@ -48,7 +48,7 @@ export const SiteLinks = {
     anchor: "Assignment 1.2",
   },
   assignment_1_3_top: {
-    href: "/assignments/milestone-1/assignment-1-3/#assignment-13-final-proposal",
+    href: "/assignments/milestone-1/assignment-1-3/#assignment-13-revised-proposals",
     anchor: "Assignment 1.3",
   },
   assignment_1_4_top: {

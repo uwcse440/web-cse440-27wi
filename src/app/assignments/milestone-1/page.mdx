@@ -1,5 +1,4 @@
 ﻿import { AssignmentDueDateTime } from "@/components/AssignmentDueDateTime";
-import { TBD } from "@/components/TBD";
 import { UnderDevelopment } from "@/components/UnderDevelopment";
 import { SiteLink } from "@/components/links/SiteLink";
 import { calendarData } from "@/data/CalendarData";
@@ -11,9 +10,9 @@ import { SiteLinks } from "@/data/SiteLinks";
 
 ## Overview
 
-You are to propose a problem and an approach that will form the basis of a project for this course.
+You are to propose a design problem and related design opportunities that will form the basis of a project for this course.
 Successful projects will observe the need for good human-centered design in an interactive computing system,
-analyze the needs and opportunities in the problem, explore potential designs, and propose a compelling solution.
+analyze needs and opportunities in the problem, explore potential designs, and propose a compelling solution.
 
 ## Milestone Assignments
 
@@ -23,7 +22,7 @@ The assignments contributing to this milestone are:
   - Due: <AssignmentDueDateTime assignmentKey={calendarData.assignments.assignment_1_1} />
 - <SiteLink linkKey={SiteLinks.assignment_1_2_top}/>: Group Proposals
   - Due: <AssignmentDueDateTime assignmentKey={calendarData.assignments.assignment_1_2} />
-- <SiteLink linkKey={SiteLinks.assignment_1_3_top}/>: Finalized Proposal
+- <SiteLink linkKey={SiteLinks.assignment_1_3_top}/>: Revised Proposals
   - Due: <AssignmentDueDateTime assignmentKey={calendarData.assignments.assignment_1_3} />
 - <SiteLink linkKey={SiteLinks.assignment_1_4_top}/>: Design Ideation
   - Due: <AssignmentDueDateTime assignmentKey={calendarData.assignments.assignment_1_4} />
@@ -32,106 +31,34 @@ The assignments contributing to this milestone are:
 
 ## Project Theme
 
-The theme for projects in this course is __self-tracking and everyday interaction with personal data__.
+The theme for projects in this course is __designing with AI__.
 
-People have long sought to better understand themselves, but continuing technology advances enable new approaches.
-Students will examine problems people encounter in gathering and gaining value from personal data,
-then explore how design insights
-can help go beyond simple data fetishes to support people in using personal data as part of reaching their goals.
+Design should start from what people need or want,
+not just what can be offered by an AI, an app, or a website.
+Consider the activities people pursue, problems people encounter, or goals that people have.
+Think about how people might be supported in these, and then about the role for interactive computing.
+This first milestone is your opportunity to think broadly about identifying a design problem.
+Subsequent milestones will focus on designing a specific solution around a specific set of tasks.
 
-Understanding and designing for self-tracking is also known as personal informatics:
+You should consider needs and opportunities
+that are important to people in long-lived activities that span different social or technological contexts.
+For example, if you want to help people manage their money,
+do not immediately limit your thinking to a single task (e.g., logging into a bank account)
+or a single well-known approach (e.g., a personal budgeting tool).
+Instead, try to consider a range of related needs and opportunities
+(e.g., how budgeting might be different for families or roommates).
 
-<blockquote className="blockquote">
-  Personal informatics systems are systems that help people collect
-  personally relevant information for the purpose of self-reflection and gaining self-knowledge.
-  <footer className="blockquote-footer">
-    [[Li et al., 2010](https://doi.org/10.1145/1753326.1753409)]
-  </footer>
-</blockquote>
-
-Self-tracking is also related to the [Quantified Self](http://quantifiedself.com/) movement, which describes itself as:
-
-<blockquote className="blockquote">
-  Self-knowledge through numbers.
-  <footer className="blockquote-footer">
-    [[Wolf, 2010](https://www.wired.com/2009/06/lbnp-knowthyself/)]
-  </footer>
-</blockquote>
-
-Instead of limiting self-tracking to dashboards for an isolated self-analyst,
-consider the many different ways people might gather and interact with personal data,
-and how they might gain meaningful value from these activities.
-
-Tracking can therefore take many forms:
-
-- Wearable sensors.
-- Phone and watch applications.
-- Appliances and other artifacts in the environment.
-- Hybrid and multi-device forms (e.g., mobile capture with later annotation or review).
-
-Tracking can include many social contexts:
-
-- People seeking help from peers (e.g., social sharing, support networks).
-- People seeking help from experts (e.g., health providers).
-- Co-located relationships (e.g., families, friends, co-workers).
-- Remote relationships (e.g., families, friends, co-workers).
-- Community organizing (e.g., people in a building, community volunteers).
-
-Tracking can explore new forms of interaction:
-
-- Conversational interfaces.
-- Tangible interfaces.
-- Ubiquitous computing interfaces.
-- Human-AI interaction.
-
-Tracking can also present new challenges and harms:
-
-- Through mis-use of a design.
-- Through mis-use of tracked data.
-
-Any problem where people gather or seek value in personal data
-introduces opportunities and challenges in designing for interaction around that data.
-
-### Thinking Big
-
-Your proposal must go beyond a technology-centric proposal of a website, phone application, or interaction.
-Instead think about the problems that people face in their lives,
-how we can approach those problems, and the role for interactive computing.
-This first milestone is your opportunity to think broadly about identifying a problem.
-Subsequent milestones will provide opportunities to focus on designing a specific technological solution to a specific set of tasks.
-
-You should identify and consider goals and activities that are important to people. Potential domains include:
-
- - Living a healthy life.
- - Managing finances effectively.
- - Managing time effectively.
- - Reducing environmental impact.
-
-Activities within personal informatics can include:
-
- - Planning to track.
- - Helping remember to track.
- - The actual act of tracking.
- - Identifying activity patterns.
- - Sharing accomplishments with friends and family.
- - Deciding to abandon tracking.
-
-Do not start with a focus on concrete one-time tasks (e.g., logging into your bank account).
-Instead identify problems in long-lived activities that span many different social or technological contexts.
-If you want to help people manage their money, do not immediately propose a website that addresses one specific task.
-Instead consider the range of other opportunities (e.g., personal mobile devices, shared family computers, point of sale systems).
-
-Focus on creating or improving a specific application or service that addresses the issues of specific people.
-Design is rarely for "everybody", but instead generally more compelling with a more clear focus.
+You may want to focus on creating or improving a design that addresses the issues of specific people.
+Design is rarely for "everybody", but instead can often be more compelling with a more clear focus.
 You must be able to create and evaluate a design within the timeframe of this course,
-so consider whether you can reasonably gain access to the necessary people.
+so consider whether you can reasonably gain access to the relevant people.
 
-We encourage you to think big, expanding your thinking to include new ideas for interaction techniques or technology platforms.
+We encourage you to expand your thinking to include new ideas for interaction techniques or technology platforms.
 Do not feel constrained by current devices or immediate implementation,
 but instead aim to explore an exciting design that could potentially motivate the development of new enabling technology.
 
-Finally, the project theme requires your proposal present some opportunity for the theme:
-__self-tracking and everyday interaction with personal data__.
-But you will ultimately follow your design process where it leads you, which may or may not emphasize self-tracking or personal data.
-Focusing on problems and opportunities, rather than specific design features,
+Finally, the project theme requires some consideration of needs and opportunities around __designing with AI__.
+You should consider where and how AI might play a role as well as where and how it could be undesirable.
+You will ultimately follow your design process where it leads you,
+so an initial focus on activities, problems, and goals
 will leave room for your design to emerge and be refined in the course of this project.

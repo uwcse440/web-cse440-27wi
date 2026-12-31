@@ -1,9 +1,8 @@
-import { isBefore, isAfter, parseISO } from "date-fns";
-
 import { calendarData } from "@/data/CalendarData";
 import { AssignmentCalendarItem, CalendarItem } from "@/types/CalendarData";
 import { calendarItems } from "@/utils/calendarData";
 import { parseCalendarDate } from "@/utils/calendarDate";
+import { isAfter, isBefore, parseISO } from "date-fns";
 
 // Extract all date strings from a calendar item (handles both `date` and `dates`).
 function datesOf(item: CalendarItem): string[] {
@@ -53,7 +52,10 @@ describe("CalendarData items", () => {
     for (const item of calendarItems(calendarData)) {
       for (const d of datesOf(item)) {
         const parsed = parseISO(d);
-        if (isBefore(parsed, instructionStart) || isAfter(parsed, instructionEnd)) {
+        if (
+          isBefore(parsed, instructionStart) ||
+          isAfter(parsed, instructionEnd)
+        ) {
           outside.push(`${item.type} "${item.title}": ${d}`);
         }
       }
@@ -88,5 +90,4 @@ describe("CalendarData assignments", () => {
     const duplicates = titles.filter((t, i) => titles.indexOf(t) !== i);
     expect(duplicates).toEqual([]);
   });
-
 });

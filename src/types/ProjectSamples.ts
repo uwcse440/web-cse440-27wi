@@ -19,7 +19,7 @@ export type ProjectSampleAssignments = {
 };
 
 export type ProjectSamples = {
-  m1_a11: { url: string };
+  m1_a11?: { url: string };
   projects: {
     folderName: string;
     projectName: string;

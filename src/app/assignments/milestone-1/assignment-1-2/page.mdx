@@ -1,16 +1,14 @@
 import { AssignmentDueDateTime } from "@/components/AssignmentDueDateTime";
-import { TBD } from "@/components/TBD";
 import { ProjectMilestoneSamples } from "@/components/ProjectMilestoneSamples";
 import { UnderDevelopment } from "@/components/UnderDevelopment";
 import { AssignmentSubmitCanvasLink } from "@/components/links/AssignmentSubmitCanvasLink";
 import { default as CanvasGroupsNotCreated } from '@/contentcomponents/CanvasGroupsNotCreated.mdx';
 import { default as ClarityAndPresentationReference } from "@/contentcomponents/ClarityAndPresentationReference.mdx";
-import { default as ContributionStatementReference } from "@/contentcomponents/ContributionStatementReference.mdx";
-import { default as ExcludedTopics } from "@/contentcomponents/ExcludedTopics.mdx";
 import { default as GroupAssignment } from "@/contentcomponents/GroupAssignment.mdx";
 import { default as PriorSamplesWarning } from "@/contentcomponents/PriorSamplesWarning.mdx";
 import { CourseDataLink } from "@/components/links/CourseDataLink";
 import { SiteLink } from "@/components/links/SiteLink";
+import { PriorSamples } from "@/components/PriorSamples";
 import { calendarData } from "@/data/CalendarData";
 import { courseData } from "@/data/CourseData";
 import { SiteLinks } from "@/data/SiteLinks";
@@ -24,23 +22,31 @@ Due: <AssignmentDueDateTime assignmentKey={calendarData.assignments.assignment_1
 This assignment is a component of <SiteLink linkKey={SiteLinks.milestone_1_top}/>.
 Be sure you have reviewed that larger context for this assignment.
 
-The goal of this assignment is to propose multiple specific problems that could form the basis of a design project for this class.
+The goal of this assignment is to propose multiple specific design problems that a project could explore within the course theme.
 Tuesday will then include presenting these for feedback from peers and course staff.
 
-Propose three specific problems that are potentially related to the course theme and could form the basis of a design project for this class.
+Propose three specific design problems that a project could explore within the course theme.
 
-For each problem, in one paragraph, describe the design problem and motivation.
-State what the problem is and why it is a problem, or describe an opportunity to enhance an existing practice or approach.
-Provide enough detail to convince a reader this is a difficult and interesting problem, worth spending a quarter considering.
+For each design problem, first describe the design problem and motivation, in one paragraph.
+Describe this in terms of an activity people pursue, a problem people encounter, or a goal that people have.
+Focus on what people want or need to accomplish, not on how they do it.
 
-Ensure each problem or opportunity is significantly different, not small variations on the same idea.
+Then describe two different design opportunities, in one paragraph each.
+Each could be an overall approach you think could be interesting to explore in a design,
+a specific feature you think could be compelling or effective in a design,
+or an idea for addressing limitations you see in current designs.
+These are not expected to be complete designs,
+but should be rough ideas that help convey that a design problem could be interesting to explore.
+You may include a simple image if that helps convey an idea.
 
-Ensure it is clear why each idea is potentially related to the course theme.
+Ideas must be meaningfully different, not small variations on an idea.
+Ensure you describe meaningfully different design problems.
+If two might seem similar, be sure to explain why they are different.
+Ensure you describe meaningfully different design opportunities,
+both within and across your design problems.
 
-If there are already well-known and widely-available solutions to your idea,
-explain how these existing solutions fall short or suggest how you may explore a different approach.
-
-<ExcludedTopics />
+You may draw upon ideas you began to develop in Assignment 1.1, but are not limited to those ideas.
+You should also continue improving your descriptions of design problems and design opportunities.
 
 ## Submission
 
@@ -54,8 +60,10 @@ Within the Drive folder for course project files:
 
 - Prepare a Slides deck with the following structure:
 
-  For each proposal (3 total):
-    - 1/2 slide: Description of the proposal.
+  For each design problem (3 total):
+    - 1 slide:
+      - Description of the design problem.
+      - Description of two design opportunities.
 
 Reminders and requirements:
 
@@ -79,30 +87,40 @@ Submit via Canvas here:
 
 ## In Class
 
-Be prepared to discuss your three proposed ideas,
+Be prepared to discuss your three design problems,
 including sharing your deck with peers for critique.
 
 ## Completion Grading
 
 This assignment will be graded on completion of the following components:
 
-1. __Problem and Motivation for Each Unique Proposed Idea__ (3 total):
+1. __Proposed Design Problems__ (3 total):
 
-   Do not submit small variations on the same idea.
+   Effectively describe and motivate a design problem that a project might explore.
 
-   Do not submit ideas within an excluded topic.
+   Ensure you are focused on what people want or need to accomplish,
+   not already focused on a specific design solution.
 
-   Be clear why each idea offers at least some potential relationship to the course theme.
+   Effectively describe 2 design opportunities around the design problem.
+
+   Ensure ideas are meaningfully different.
 
 2. __Novelty and Creativity__:
 
-   If there are already well-known and widely-available solutions to your proposed idea,
-   explain how these existing solutions fall short or suggest how you may explore a different approach.
+   Ensure you are developing ideas that are different from well-known and widely-available solutions.
+
+   Ensure your design opportunities suggest directions that could be interesting to explore in a project.
+
+   Develop design problems and design opportunities that can support strong differentiation and learning in the project sequence.
 
 3. __Clarity and Presentation__
+
+<PriorSamples>
 
 ## Prior Samples
 
 <PriorSamplesWarning />
 
 <ProjectMilestoneSamples assignment='m1_a12' />
+
+</PriorSamples>

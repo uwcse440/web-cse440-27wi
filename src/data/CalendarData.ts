@@ -86,8 +86,7 @@ export const calendarData: CourseCalendarData = {
       type: "lecture",
       date: verifyCalendarDate("2027-01-12", "Tue"),
       timeAndLocation: TIME_AND_LOCATION_LECTURE,
-      // title: "Introduction to Critique",
-      title: "Lecture: TBD",
+      title: "Lecture: Introduction to Critique",
     },
     {
       type: "lecture",
@@ -312,54 +311,66 @@ export const calendarData: CourseCalendarData = {
     // //
     // // Milestone 1
     // //
-    // assignment_1_1: {
-    // type: "assignment",
-    // title: "Assignment 1.1: Individual Brainstorm",
-    // link: SiteLinks.assignment_1_1_top.href,
-    // date: verifyCalendarDate("2027-01-05", "Tue"),
-    // submission: "canvas",
-    // submitCanvasTime: "10:00pm",
-    // },
-    // assignment_1_2: {
-    // type: "assignment",
-    // title: "Assignment 1.2: Group Proposals",
-    // link: SiteLinks.assignment_1_2_top.href,
-    // date: verifyCalendarDate("2027-01-11", "Mon"),
-    // submission: "canvas",
-    // submitCanvasTime: "3:00pm",
-    // },
-    // assignment_1_3: {
-    // type: "assignment",
-    // title: "Assignment 1.3: Final Proposal",
-    // link: SiteLinks.assignment_1_3_top.href,
-    // date: verifyCalendarDate("2027-01-14", "Thu"),
-    // submission: "canvas",
-    // submitCanvasTime: "3:00pm",
-    // },
-    // assignment_1_4: {
-    // type: "assignment",
-    // title: "Assignment 1.4: Design Ideation",
-    // link: SiteLinks.assignment_1_4_top.href,
-    // date: verifyCalendarDate("2027-01-15", "Fri"),
-    // submission: "canvas",
-    // submitCanvasTime: "8:00pm",
-    // },
-    // milestone_1_report: {
-    // type: "assignment",
-    // title: "Milestone 1: Report",
-    // link: SiteLinks.milestone_1_report_top.href,
-    // date: verifyCalendarDate("2027-01-19", "Tue"),
-    // submission: "canvas",
-    // submitCanvasTime: "3:00pm",
-    // },
-    // milestone_1_contribution_statement: {
-    // type: "assignment",
-    // title: "Milestone 1: Contribution Statement",
-    // link: SiteLinks.milestone_1_report_top.href,
-    // date: verifyCalendarDate("2027-01-20", "Wed"),
-    // submission: "canvas",
-    // submitCanvasTime: "8:00pm",
-    // },
+    assignment_1_1: {
+      type: "assignment",
+      title: "Assignment 1.1: Individual Brainstorm",
+      link: SiteLinks.assignment_1_1_top.href,
+      date: verifyCalendarDate("2027-01-06", "Wed"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043404",
+    },
+    assignment_1_2: {
+      type: "assignment",
+      title: "Assignment 1.2: Group Proposals",
+      link: SiteLinks.assignment_1_2_top.href,
+      date: verifyCalendarDate("2027-01-11", "Mon"),
+      submission: "canvas",
+      submitCanvasTime: "3:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043405",
+    },
+    assignment_1_3: {
+      type: "assignment",
+      title: "Assignment 1.3: Revised Proposals",
+      link: SiteLinks.assignment_1_3_top.href,
+      date: verifyCalendarDate("2027-01-14", "Thu"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043406",
+    },
+    assignment_1_4: {
+      type: "assignment",
+      title: "Assignment 1.4: Design Ideation",
+      link: SiteLinks.assignment_1_4_top.href,
+      date: verifyCalendarDate("2027-01-15", "Fri"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043407",
+    },
+    milestone_1_report: {
+      type: "assignment",
+      title: "Milestone 1: Report",
+      link: SiteLinks.milestone_1_report_top.href,
+      date: verifyCalendarDate("2027-01-18", "Mon"),
+      submission: "canvas",
+      submitCanvasTime: "3:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043426",
+    },
+    milestone_1_contribution_statement: {
+      type: "assignment",
+      title: "Milestone 1: Contribution Statement",
+      link: SiteLinks.milestone_1_report_top.href,
+      date: verifyCalendarDate("2027-01-19", "Tue"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043424",
+    },
 
     // //
     // // Milestone 2

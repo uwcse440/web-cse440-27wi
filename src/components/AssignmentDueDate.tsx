@@ -1,9 +1,9 @@
 import * as React from "react";
 
 import { TBD } from "@/components/TBD";
-import { formatCalendarDate } from "@/utils/calendarDate";
 import { AssignmentCalendarItem } from "@/types/CalendarData";
 import { OuterComponent } from "@/types/OuterComponent";
+import { formatCalendarDate } from "@/utils/calendarDate";
 import Box from "@mui/material/Box";
 
 export const ASSIGNMENT_DATE_FORMAT = "EEEE, MMMM d";

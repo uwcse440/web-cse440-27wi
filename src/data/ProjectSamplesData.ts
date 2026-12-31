@@ -1,6 +1,13 @@
 import { ProjectSamples } from "@/types/ProjectSamples";
 
 export const projectSamples: ProjectSamples = {
+  projects: [],
+};
+
+// Samples from Autumn 2024, kept to show the format.
+// Replace the empty list above once there are samples for this offering.
+/*
+export const projectSamples: ProjectSamples = {
   m1_a11: {
     url: "https://canvas.uw.edu/files/100000139096905",
   },
@@ -218,3 +225,4 @@ export const projectSamples: ProjectSamples = {
     },
   ],
 };
+*/

@@ -16,10 +16,7 @@ import {
   HolidayCalendarItem,
 } from "@/types/CalendarData";
 import { filterAssignmentCalendarItems } from "@/utils/calendarData";
-import {
-  formatCalendarDate,
-  parseCalendarDate,
-} from "@/utils/calendarDate";
+import { formatCalendarDate, parseCalendarDate } from "@/utils/calendarDate";
 import { idAnchorText } from "@/utils/idAnchorText";
 import { ExpandCircleDownOutlined } from "@mui/icons-material";
 import { Box, Collapse, Grid, Paper, Typography } from "@mui/material";
