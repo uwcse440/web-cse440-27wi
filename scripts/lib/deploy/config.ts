@@ -73,11 +73,8 @@ export function parseConfig(text: string, source: string): DeployConfig {
 export function loadConfig(configPath: string): DeployConfig {
   if (!existsSync(configPath)) {
     throw new DeployError(
-      "scripts/deploy.config.json not found. Copy scripts/deploy.config.example.json and fill it in.",
+      "secrets/deploy.json not found. Copy secrets/deploy.example.json and fill it in.",
     );
   }
-  return parseConfig(
-    readFileSync(configPath, "utf8"),
-    "scripts/deploy.config.json",
-  );
+  return parseConfig(readFileSync(configPath, "utf8"), "secrets/deploy.json");
 }
