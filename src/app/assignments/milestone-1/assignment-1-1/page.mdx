@@ -134,6 +134,12 @@ This assignment will be graded on completion of the following components:
 
 Examples of brainstorms are linked from prior offerings:
 
-- <AppLink href={projectSamples.m1_a11?.url}>Sample Submissions</AppLink> in Autumn 2024
+<ul>
+  {projectSamples.map((offering) => (
+    <li key={offering.offering}>
+      <AppLink href={offering.m1_a11_combined.url}>Sample Submissions</AppLink> in {offering.offering}
+    </li>
+  ))}
+</ul>
 
 </PriorSamples>
