@@ -1,0 +1,22 @@
+[
+  {
+    "offering": "Autumn 2025",
+    "path": "25au",
+    "names": {
+      "abroad": "Abroad",
+      "goalkeeper": "GoalKeeper",
+      "netizen": "Netizen",
+      "reform": "Re:Form"
+    }
+  },
+  {
+    "offering": "Autumn 2024",
+    "path": "24au",
+    "names": {
+      "boredwalk": "BoredWalk",
+      "potpal": "Pot Pal",
+      "preparebear": "Prepare Bear",
+      "tiltd": "Tiltd"
+    }
+  }
+]
