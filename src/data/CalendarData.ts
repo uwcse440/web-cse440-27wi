@@ -351,22 +351,26 @@ export const calendarData: CourseCalendarData = {
       submitCanvasLink:
         "https://canvas.uw.edu/courses/1943801/assignments/12043407",
     },
-    // milestone_1_report: {
-    // type: "assignment",
-    // title: "Milestone 1: Report",
-    // link: SiteLinks.milestone_1_report_top.href,
-    // date: verifyCalendarDate("2027-01-19", "Tue"),
-    // submission: "canvas",
-    // submitCanvasTime: "3:00pm",
-    // },
-    // milestone_1_contribution_statement: {
-    // type: "assignment",
-    // title: "Milestone 1: Contribution Statement",
-    // link: SiteLinks.milestone_1_report_top.href,
-    // date: verifyCalendarDate("2027-01-20", "Wed"),
-    // submission: "canvas",
-    // submitCanvasTime: "8:00pm",
-    // },
+    milestone_1_report: {
+      type: "assignment",
+      title: "Milestone 1: Report",
+      link: SiteLinks.milestone_1_report_top.href,
+      date: verifyCalendarDate("2027-01-18", "Mon"),
+      submission: "canvas",
+      submitCanvasTime: "3:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043426",
+    },
+    milestone_1_contribution_statement: {
+      type: "assignment",
+      title: "Milestone 1: Contribution Statement",
+      link: SiteLinks.milestone_1_report_top.href,
+      date: verifyCalendarDate("2027-01-19", "Tue"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043424",
+    },
 
     // //
     // // Milestone 2
