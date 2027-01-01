@@ -144,7 +144,7 @@ describe("connect", () => {
   it("gives up on a command the server never finishes", async () => {
     session = await connect(config(), async () => "secret");
     await expect(runRemote(session, "hang", undefined, 100)).rejects.toThrow(
-      /did not finish a command/,
+      /did not finish this command within 0 seconds:\nhang/,
     );
   });
 

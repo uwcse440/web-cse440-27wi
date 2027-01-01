@@ -214,7 +214,7 @@ export function runRemote(
         channel?.close();
         reject(
           new DeployError(
-            `The server did not finish a command within ${Math.round(timeoutMs / 1000)} seconds.`,
+            `The server did not finish this command within ${Math.round(timeoutMs / 1000)} seconds:\n${command}`,
           ),
         );
       });
