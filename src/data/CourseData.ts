@@ -21,6 +21,11 @@ export const courseData = {
     href: "https://drive.google.com/drive/folders/1wshREu8qyfXtovNRei6w2SLBocP4qord?usp=sharing",
   },
 
+  // Link to Ed Discussion.
+  linkEdDiscussion: {
+    href: "https://edstem.org/us/courses/109686/discussion",
+  },
+
   // Links to Figma poster templates.
   linkFigmaPosterTemplates: {
     href: "https://www.figma.com/file/fK3x9CC0ZGXxjvvSfHg2t9/CSE440-Poster-Example-%26-Template?type=design&node-id=0%3A1&mode=design&t=4hrUv6ue9a5HxeXn-1",
