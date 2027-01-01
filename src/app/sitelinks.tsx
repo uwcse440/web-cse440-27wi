@@ -19,6 +19,7 @@ export const SITE_LINKS = [
 export const PAGE_LINKS_MILESTONE_1 = [
   SiteLinks.milestone_1_top,
   [
+    SiteLinks.assignment_0_top,
     SiteLinks.assignment_1_1_top,
     SiteLinks.assignment_1_2_top,
     SiteLinks.assignment_1_3_top,
