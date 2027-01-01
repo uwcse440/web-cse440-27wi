@@ -7,5 +7,7 @@ import { projectSamples } from "@/data/ProjectSamplesData";
 export const PriorSamples: React.FunctionComponent<React.PropsWithChildren> = ({
   children,
 }) => {
-  return projectSamples.projects.length > 0 ? <>{children}</> : null;
+  return projectSamples.some((offering) => offering.projects.length > 0) ? (
+    <>{children}</>
+  ) : null;
 };

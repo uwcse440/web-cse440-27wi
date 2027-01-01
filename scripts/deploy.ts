@@ -26,7 +26,7 @@ import { uploadQuestion } from "./lib/deploy/stalePaths";
 // The steps are in scripts/lib/deploy.
 
 const ROOT = path.resolve(__dirname, "..");
-const CONFIG_PATH = path.join(ROOT, "scripts", "deploy.config.json");
+const CONFIG_PATH = path.join(ROOT, "secrets", "deploy.json");
 const ENV_PRODUCTION_PATH = path.join(ROOT, ".env.production");
 const DIST_PATH = path.join(ROOT, "dist");
 

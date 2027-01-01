@@ -19,7 +19,9 @@ export type ProjectSampleAssignments = {
 };
 
 export type ProjectSamples = {
-  m1_a11?: { url: string };
+  // Which offering the samples are from, such as "Autumn 2024".
+  offering: string;
+  m1_a11_combined: { url: string };
   projects: {
     folderName: string;
     projectName: string;

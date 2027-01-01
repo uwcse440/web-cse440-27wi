@@ -14,8 +14,8 @@ upload). The server needs GNU find, xargs, and sha256sum. Then it asks one
 question, which covers the upload and any deletions listed, and does not ask
 again. A dry run stops after the comparison.
 
-Server details are read from scripts/deploy.config.json, which is not
-committed. Copy scripts/deploy.config.example.json and fill it in:
+Server details are read from secrets/deploy.json, which is not committed.
+Copy secrets/deploy.example.json and fill it in:
   user        your login on the server
   host        the server's name
   port        optional, 22 if left out
