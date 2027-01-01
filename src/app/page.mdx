@@ -12,6 +12,7 @@ import { Paths } from "@/paths";
 import { TimeAndLocationLecture } from "./_components/TimeAndLocationLecture";
 import { TimeAndLocationSection } from "./_components/TimeAndLocationSection";
 
+import imgAiForCollaboration from "public/images/ai_for_collaboration.png";
 import imgPhotoJames from "public/images/photo_james.jpg";
 import imgPhotoKat from "public/images/photo_kat.jpg";
 import imgPhotoMiriam from "public/images/photo_miriam.jpg";
@@ -284,8 +285,20 @@ This is intended to provide peace of mind that final grades were not defined by 
 
 ## Course AI Policy
 
-This course adopts a policy based on the
-<CourseDataLink linkKey={courseData.linkCourseAiPolicy}>Allen School's AI for Collaboration policy</CourseDataLink>.
+<Box display="flex" flexDirection="row" alignItems="center">
+  <Box flexShrink={0} marginRight={2}>
+    {/* alt="", Treat as decorative, because the policy is named in the adjacent text */}
+    <Image src={imgAiForCollaboration}
+           basePath={Paths.basePath}
+           height="48"
+           alt=""
+    />
+  </Box>
+  <Box>
+    This course adopts a policy based on the{" "}
+    <CourseDataLink linkKey={courseData.linkCourseAiPolicy}>Allen School's AI for Collaboration policy</CourseDataLink>.
+  </Box>
+</Box>
 
 We do not expect strong performance in this course to require AI usage,
 but we understand that generative AI is a commonly-used tool in many design contexts.
