@@ -14,11 +14,11 @@ const TIME_AND_LOCATION_LECTURE: TimeAndLocation = {
 const TIME_AND_LOCATION_SECTIONS: TimeAndLocationSections = {
   A: {
     time: "11:30 to 12:20",
-    location: "ECE 031",
+    location: "BAG 108",
   },
   B: {
     time: "1:30 to 2:20",
-    location: "MGH 242",
+    location: "BAG 108",
   },
 };
 
