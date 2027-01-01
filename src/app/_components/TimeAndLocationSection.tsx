@@ -1,5 +1,6 @@
 import * as React from "react";
 
+import { RoomLink } from "@/app/_components/RoomLink";
 import { calendarData } from "@/data/CalendarData";
 
 export const TimeAndLocationSection = (): React.ReactNode => {
@@ -9,7 +10,7 @@ export const TimeAndLocationSection = (): React.ReactNode => {
         ([sectionId, timeAndLocation]) => (
           <li key={sectionId}>
             Section {sectionId}: Fridays, {timeAndLocation.time},{" "}
-            {timeAndLocation.location}
+            <RoomLink room={timeAndLocation.location} />
           </li>
         ),
       )}

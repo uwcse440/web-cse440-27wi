@@ -24,7 +24,11 @@ export function LayoutSidebar({}: LayoutSidebarProps) {
     if (routeSegments.length >= 1) {
       if (routeSegments[0] === "assignments") {
         if (routeSegments.length >= 2) {
-          if (routeSegments[1] === "milestone-1") {
+          // Assignment 0 is part of Milestone 1.
+          if (
+            routeSegments[1] === "assignment-0" ||
+            routeSegments[1] === "milestone-1"
+          ) {
             return PAGE_LINKS_MILESTONE_1;
           } else if (routeSegments[1] === "milestone-2") {
             return PAGE_LINKS_MILESTONE_2;

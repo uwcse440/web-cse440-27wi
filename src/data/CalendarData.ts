@@ -14,11 +14,11 @@ const TIME_AND_LOCATION_LECTURE: TimeAndLocation = {
 const TIME_AND_LOCATION_SECTIONS: TimeAndLocationSections = {
   A: {
     time: "11:30 to 12:20",
-    location: "ECE 031",
+    location: "BAG 108",
   },
   B: {
     time: "1:30 to 2:20",
-    location: "MGH 242",
+    location: "BAG 108",
   },
 };
 
@@ -32,15 +32,15 @@ const TIME_AND_LOCATION_POSTER_SESSION: TimeAndLocation = {
   location: "CSE Atrium",
 };
 
-// const TIME_AND_LOCATION_OFFICE_HOUR_KAT: TimeAndLocation = {
-//   time: "3:00 to 4:00",
-//   location: "CSE2 151",
-// };
+const TIME_AND_LOCATION_OFFICE_HOUR_KAT: TimeAndLocation = {
+  time: "2:00 to 3:00",
+  location: "CSE 4th Floor Landing",
+};
 
-// const TIME_AND_LOCATION_OFFICE_HOUR_MIRIAM: TimeAndLocation = {
-//   time: "12:00 to 1:00",
-//   location: "CSE 5th Floor Breakout",
-// };
+const TIME_AND_LOCATION_OFFICE_HOUR_MIRIAM: TimeAndLocation = {
+  time: "1:00 to 3:00",
+  location: "CSE 220",
+};
 
 export const calendarData: CourseCalendarData = {
   datesOfInstruction: {
@@ -261,52 +261,54 @@ export const calendarData: CourseCalendarData = {
   ],
 
   officeHours: [
-    // {
-    //   type: "officeHour",
-    //   title: "Office Hour: Kat",
-    //   timeAndLocation: TIME_AND_LOCATION_OFFICE_HOUR_KAT,
-    //   dates: [
-    //     verifyCalendarDate("2027-01-13", "Wed"),
-    //     verifyCalendarDate("2027-01-20", "Wed"),
-    //     verifyCalendarDate("2027-01-27", "Wed"),
-    //     verifyCalendarDate("2027-02-03", "Wed"),
-    //     verifyCalendarDate("2027-02-10", "Wed"),
-    //     verifyCalendarDate("2027-02-17", "Wed"),
-    //     verifyCalendarDate("2027-02-24", "Wed"),
-    //     // verifyCalendarDate("2027-03-03", "Wed"), // Exam Grading
-    //     verifyCalendarDate("2027-03-10", "Wed"),
-    //   ],
-    // },
-    // {
-    //   type: "officeHour",
-    //   title: "Office Hour: Miriam",
-    //   timeAndLocation: TIME_AND_LOCATION_OFFICE_HOUR_MIRIAM,
-    //   dates: [
-    //     verifyCalendarDate("2027-01-14", "Thu"),
-    //     verifyCalendarDate("2027-01-21", "Thu"),
-    //     verifyCalendarDate("2027-01-28", "Thu"),
-    //     verifyCalendarDate("2027-02-04", "Thu"),
-    //     verifyCalendarDate("2027-02-11", "Thu"),
-    //     verifyCalendarDate("2027-02-18", "Thu"),
-    //     verifyCalendarDate("2027-02-25", "Thu"),
-    //     verifyCalendarDate("2027-03-04", "Thu"),
-    //     verifyCalendarDate("2027-03-11", "Thu"),
-    //   ],
-    // },
+    {
+      type: "officeHour",
+      title: "Office Hour: Kat",
+      timeAndLocation: TIME_AND_LOCATION_OFFICE_HOUR_KAT,
+      dates: [
+        verifyCalendarDate("2027-01-13", "Wed"),
+        verifyCalendarDate("2027-01-20", "Wed"),
+        verifyCalendarDate("2027-01-27", "Wed"),
+        verifyCalendarDate("2027-02-03", "Wed"),
+        verifyCalendarDate("2027-02-10", "Wed"),
+        verifyCalendarDate("2027-02-17", "Wed"),
+        verifyCalendarDate("2027-02-24", "Wed"),
+        verifyCalendarDate("2027-03-03", "Wed"),
+        verifyCalendarDate("2027-03-10", "Wed"),
+      ],
+    },
+    {
+      type: "officeHour",
+      title: "Office Hour: Miriam",
+      timeAndLocation: TIME_AND_LOCATION_OFFICE_HOUR_MIRIAM,
+      dates: [
+        verifyCalendarDate("2027-01-14", "Thu"),
+        verifyCalendarDate("2027-01-21", "Thu"),
+        verifyCalendarDate("2027-01-28", "Thu"),
+        verifyCalendarDate("2027-02-04", "Thu"),
+        verifyCalendarDate("2027-02-11", "Thu"),
+        verifyCalendarDate("2027-02-18", "Thu"),
+        verifyCalendarDate("2027-02-25", "Thu"),
+        verifyCalendarDate("2027-03-04", "Thu"),
+        verifyCalendarDate("2027-03-11", "Thu"),
+      ],
+    },
   ],
 
   assignments: {
     // //
     // // Assignment 0
     // //
-    // assignment_0: {
-    // type: "assignment",
-    // title: "Assignment 0: Introduction Slide",
-    // link: SiteLinks.assignment_0_top.href,
-    // date: verifyCalendarDate("2027-01-13", "Wed"),
-    // submission: "canvas",
-    // submitCanvasTime: "8:00pm",
-    // },
+    assignment_0: {
+      type: "assignment",
+      title: "Assignment 0: Introduction Slide",
+      link: SiteLinks.assignment_0_top.href,
+      date: verifyCalendarDate("2027-01-07", "Thu"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043403",
+    },
 
     // //
     // // Milestone 1

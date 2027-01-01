@@ -16,9 +16,19 @@ export const courseData = {
     href: "https://canvas.uw.edu/courses/1943801",
   },
 
+  // Link to the Allen School's AI for Collaboration course AI policy.
+  linkCourseAiPolicy: {
+    href: "https://docs.google.com/document/u/0/d/1M7QPks_ZuLZKDfIb0FHhY-9QI9U2XKuoPoVSWnC3dvg/edit",
+  },
+
   // Link to Google Drive folder shared with students.
   linkDrive: {
     href: "https://drive.google.com/drive/folders/1wshREu8qyfXtovNRei6w2SLBocP4qord?usp=sharing",
+  },
+
+  // Link to Ed Discussion.
+  linkEdDiscussion: {
+    href: "https://edstem.org/us/courses/109686/discussion",
   },
 
   // Links to Figma poster templates.
