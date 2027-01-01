@@ -299,14 +299,16 @@ export const calendarData: CourseCalendarData = {
     // //
     // // Assignment 0
     // //
-    // assignment_0: {
-    // type: "assignment",
-    // title: "Assignment 0: Introduction Slide",
-    // link: SiteLinks.assignment_0_top.href,
-    // date: verifyCalendarDate("2027-01-13", "Wed"),
-    // submission: "canvas",
-    // submitCanvasTime: "8:00pm",
-    // },
+    assignment_0: {
+      type: "assignment",
+      title: "Assignment 0: Introduction Slide",
+      link: SiteLinks.assignment_0_top.href,
+      date: verifyCalendarDate("2027-01-07", "Thu"),
+      submission: "canvas",
+      submitCanvasTime: "8:00pm",
+      submitCanvasLink:
+        "https://canvas.uw.edu/courses/1943801/assignments/12043403",
+    },
 
     // //
     // // Milestone 1
